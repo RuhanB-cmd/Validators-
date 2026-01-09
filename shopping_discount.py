@@ -1,6 +1,6 @@
 before_discount = float(input("Enter the total amount before discount: "))
 
-if before_discount >= 5000:
+if before_discount >= 6000:
 	discount = 0.10
 elif before_discount >= 2000:
 	discount = 0.05
